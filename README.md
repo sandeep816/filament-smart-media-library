@@ -4,17 +4,28 @@ A robust, WordPress-style centralized media library for Filament Admin Panel.
 
 This plugin provides a dedicated "Smart Media" section in your admin panel where you can upload, manage, and arrange your media files with a beautiful grid layout.
 
-## Features
+## Features Status
 
--   **Grid View**: Visual card-based layout for easy media browsing.
--   **Bulk Upload**: Drag and drop multiple files to upload instantly.
--   **Quick Actions**:
-    -   **Copy URL**: One-click copy to clipboard.
-    -   **Download**: Download files directly.
-    -   **Edit Metadata**: Manage Alt Text, Title, and Description.
--   **Search & Filter**: Find files quickly by name.
--   **Newest First**: Automatically sorts uploads to show the latest files at the top.
--   **Zero Config**: Works out of the box with standard Spatie Media Library tables.
+### Core Features
+
+-   [x] **Centralized Library**: Single unified place for all media.
+-   [x] **Drag & Drop Upload**: Seamless drag-and-drop interface.
+-   [x] **Grid View**: Beautiful masonry-style grid for browsing.
+-   [ ] **List View**: Toggle-able list view for detailed file info.
+-   [x] **Bulk Upload**: Upload multiple files at once.
+-   [x] **Search**: Instantly find files by filename.
+-   [ ] **Filter by Type**: Filtering for Images, Videos, Documents.
+-   [x] **Metadata**: Edit Alt Text, Title, and Description.
+-   [x] **Copy URL**: One-click ID/URL copying.
+-   [x] **Thumbnails**: Automatic preview creation.
+
+### Advanced Features (Planned)
+
+-   [ ] **Media Picker Modal**: Select images directly in forms (Coming Soon).
+-   [ ] **Folders / Collections**: Organize media into virtual folders.
+-   [ ] **Image Editor**: Crop, rotate, and resize within the admin.
+-   [ ] **Duplicate Detection**: Prevent uploading same file twice.
+-   [ ] **Usage Tracking**: See where an image is used.
 
 ## Table of Contents
 
