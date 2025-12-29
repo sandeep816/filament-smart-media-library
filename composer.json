@@ -1,0 +1,30 @@
+{
+    "name": "sandeep/smart-media-library",
+    "description": "A smart, centralized media library plugin for Filament.",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sandeep",
+            "email": "sandeep@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "filament/filament": "^4.0",
+        "spatie/laravel-medialibrary": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sandeep\\SmartMediaLibrary\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sandeep\\SmartMediaLibrary\\SmartMediaLibraryServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
